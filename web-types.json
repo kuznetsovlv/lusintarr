@@ -1,0 +1,299 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JetBrains/web-types/master/schema/web-types.json",
+  "name": "lusintarr",
+  "version": "0.4.1",
+  "description-markup": "markdown",
+  "contributions": {
+    "css": {
+      "properties": [
+        {
+          "name": "--lus-color-background",
+          "description": "Default Lusintarr background color."
+        },
+        {
+          "name": "--lus-color-foreground",
+          "description": "Default Lusintarr foreground color."
+        },
+        {
+          "name": "--lus-color-border",
+          "description": "Default Lusintarr border color."
+        },
+        {
+          "name": "--lus-color-focus",
+          "description": "Default Lusintarr focus color."
+        },
+
+        {
+          "name": "--lus-radius-sm",
+          "description": "Small Lusintarr border-radius token."
+        },
+        {
+          "name": "--lus-radius-md",
+          "description": "Medium Lusintarr border-radius token."
+        },
+        {
+          "name": "--lus-radius-lg",
+          "description": "Large Lusintarr border-radius token."
+        },
+        {
+          "name": "--lus-radius-xl",
+          "description": "Extra-large Lusintarr border-radius token."
+        },
+
+        {
+          "name": "--lus-background",
+          "description": "Default composite background used by Lusintarr components."
+        },
+        {
+          "name": "--lus-margin",
+          "description": "Default composite margin token."
+        },
+        {
+          "name": "--lus-padding",
+          "description": "Default composite padding token."
+        },
+        {
+          "name": "--lus-border",
+          "description": "Default composite border token."
+        },
+        {
+          "name": "--lus-border-radius",
+          "description": "Default composite border-radius token."
+        },
+        {
+          "name": "--lus-shadow",
+          "description": "Default composite box-shadow token."
+        },
+        {
+          "name": "--lus-outline",
+          "description": "Default composite outline token."
+        },
+        {
+          "name": "--lus-outline-offset",
+          "description": "Default outline offset."
+        },
+        {
+          "name": "--lus-mask",
+          "description": "Default composite CSS mask token."
+        },
+
+        {
+          "name": "--lus-scrollbar-width",
+          "description": "Default standardized scrollbar width.",
+          "values": ["auto", "thin", "none"]
+        },
+        {
+          "name": "--lus-scrollbar-color",
+          "description": "Default standardized scrollbar color. Accepts `auto` or thumb and track colors."
+        },
+        {
+          "name": "--lus-scrollbar-gutter",
+          "description": "Default scrollbar gutter behavior.",
+          "values": ["auto", "stable", "stable both-edges"]
+        },
+        {
+          "name": "--lus-scrollbar-size",
+          "description": "Width and height of a custom scrollbar."
+        },
+        {
+          "name": "--lus-scrollbar-track-background",
+          "description": "Background of a custom scrollbar track."
+        },
+        {
+          "name": "--lus-scrollbar-track-border",
+          "description": "Border of a custom scrollbar track."
+        },
+        {
+          "name": "--lus-scrollbar-track-border-radius",
+          "description": "Border radius of a custom scrollbar track."
+        },
+        {
+          "name": "--lus-scrollbar-track-shadow",
+          "description": "Box shadow of a custom scrollbar track."
+        },
+        {
+          "name": "--lus-scrollbar-thumb-background",
+          "description": "Background of a custom scrollbar thumb."
+        },
+        {
+          "name": "--lus-scrollbar-thumb-border",
+          "description": "Border of a custom scrollbar thumb."
+        },
+        {
+          "name": "--lus-scrollbar-thumb-border-radius",
+          "description": "Border radius of a custom scrollbar thumb."
+        },
+        {
+          "name": "--lus-scrollbar-thumb-shadow",
+          "description": "Box shadow of a custom scrollbar thumb."
+        },
+        {
+          "name": "--lus-scrollbar-thumb-background-hover",
+          "description": "Background of a hovered custom scrollbar thumb."
+        },
+        {
+          "name": "--lus-scrollbar-thumb-background-active",
+          "description": "Background of an active custom scrollbar thumb."
+        },
+        {
+          "name": "--lus-scrollbar-corner-background",
+          "description": "Background of the custom scrollbar corner."
+        },
+
+        {
+          "name": "--lus-virtual-list-background",
+          "description": "Background of the VirtualList scroll viewport. Falls back to `--lus-background`."
+        },
+        {
+          "name": "--lus-virtual-list-margin",
+          "description": "Margin of the VirtualList scroll viewport. Falls back to `--lus-margin`."
+        },
+        {
+          "name": "--lus-virtual-list-padding",
+          "description": "Padding of the VirtualList scroll viewport. Falls back to `--lus-padding`."
+        },
+        {
+          "name": "--lus-virtual-list-border",
+          "description": "Border of the VirtualList scroll viewport. Falls back to `--lus-border`."
+        },
+        {
+          "name": "--lus-virtual-list-border-radius",
+          "description": "Border radius of the VirtualList scroll viewport. Falls back to `--lus-border-radius`."
+        },
+        {
+          "name": "--lus-virtual-list-shadow",
+          "description": "Box shadow of the VirtualList scroll viewport. Falls back to `--lus-shadow`."
+        },
+        {
+          "name": "--lus-virtual-list-outline",
+          "description": "Outline of the VirtualList scroll viewport. Falls back to `--lus-outline`."
+        },
+        {
+          "name": "--lus-virtual-list-outline-offset",
+          "description": "Outline offset of the VirtualList scroll viewport. Falls back to `--lus-outline-offset`."
+        },
+        {
+          "name": "--lus-virtual-list-mask",
+          "description": "CSS mask of the VirtualList scroll viewport. Falls back to `--lus-mask`."
+        },
+
+        {
+          "name": "--lus-virtual-list-content-background",
+          "description": "Background of the internal VirtualList `ul` or `ol` canvas."
+        },
+        {
+          "name": "--lus-virtual-list-content-shadow",
+          "description": "Box shadow of the internal VirtualList `ul` or `ol` canvas."
+        },
+        {
+          "name": "--lus-virtual-list-content-outline",
+          "description": "Outline of the internal VirtualList `ul` or `ol` canvas."
+        },
+        {
+          "name": "--lus-virtual-list-content-outline-offset",
+          "description": "Outline offset of the internal VirtualList `ul` or `ol` canvas."
+        },
+        {
+          "name": "--lus-virtual-list-content-mask",
+          "description": "CSS mask of the internal VirtualList `ul` or `ol` canvas."
+        },
+
+        {
+          "name": "--lus-virtual-list-item-background",
+          "description": "Background of a VirtualList item."
+        },
+        {
+          "name": "--lus-virtual-list-item-padding",
+          "description": "Padding of a VirtualList item. Included in item measurement."
+        },
+        {
+          "name": "--lus-virtual-list-item-border",
+          "description": "Border of a VirtualList item. Included in item measurement."
+        },
+        {
+          "name": "--lus-virtual-list-item-border-radius",
+          "description": "Border radius of a VirtualList item."
+        },
+        {
+          "name": "--lus-virtual-list-item-shadow",
+          "description": "Box shadow of a VirtualList item."
+        },
+        {
+          "name": "--lus-virtual-list-item-outline",
+          "description": "Outline of a VirtualList item."
+        },
+        {
+          "name": "--lus-virtual-list-item-outline-offset",
+          "description": "Outline offset of a VirtualList item."
+        },
+        {
+          "name": "--lus-virtual-list-item-mask",
+          "description": "CSS mask of a VirtualList item."
+        },
+
+        {
+          "name": "--lus-virtual-list-scrollbar-width",
+          "description": "Standardized scrollbar width for VirtualList.",
+          "values": ["auto", "thin", "none"]
+        },
+        {
+          "name": "--lus-virtual-list-scrollbar-color",
+          "description": "Standardized scrollbar color for VirtualList."
+        },
+        {
+          "name": "--lus-virtual-list-scrollbar-gutter",
+          "description": "Scrollbar gutter behavior for VirtualList.",
+          "values": ["auto", "stable", "stable both-edges"]
+        },
+        {
+          "name": "--lus-virtual-list-scrollbar-size",
+          "description": "Width and height of the custom VirtualList scrollbar."
+        },
+        {
+          "name": "--lus-virtual-list-scrollbar-track-background",
+          "description": "Background of the custom VirtualList scrollbar track."
+        },
+        {
+          "name": "--lus-virtual-list-scrollbar-track-border",
+          "description": "Border of the custom VirtualList scrollbar track."
+        },
+        {
+          "name": "--lus-virtual-list-scrollbar-track-border-radius",
+          "description": "Border radius of the custom VirtualList scrollbar track."
+        },
+        {
+          "name": "--lus-virtual-list-scrollbar-track-shadow",
+          "description": "Box shadow of the custom VirtualList scrollbar track."
+        },
+        {
+          "name": "--lus-virtual-list-scrollbar-thumb-background",
+          "description": "Background of the custom VirtualList scrollbar thumb."
+        },
+        {
+          "name": "--lus-virtual-list-scrollbar-thumb-border",
+          "description": "Border of the custom VirtualList scrollbar thumb."
+        },
+        {
+          "name": "--lus-virtual-list-scrollbar-thumb-border-radius",
+          "description": "Border radius of the custom VirtualList scrollbar thumb."
+        },
+        {
+          "name": "--lus-virtual-list-scrollbar-thumb-shadow",
+          "description": "Box shadow of the custom VirtualList scrollbar thumb."
+        },
+        {
+          "name": "--lus-virtual-list-scrollbar-thumb-background-hover",
+          "description": "Background of the custom VirtualList scrollbar thumb while hovered."
+        },
+        {
+          "name": "--lus-virtual-list-scrollbar-thumb-background-active",
+          "description": "Background of the custom VirtualList scrollbar thumb while active."
+        },
+        {
+          "name": "--lus-virtual-list-scrollbar-corner-background",
+          "description": "Background of the custom VirtualList scrollbar corner."
+        }
+      ]
+    }
+  }
+}

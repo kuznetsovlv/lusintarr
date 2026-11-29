@@ -119,6 +119,7 @@ export interface VirtualListProps extends HTMLAttributes<
   defaultScrollBehavior?: ScrollBehavior;
 
   variant?: string;
+  scrollbar?: 'native' | 'custom';
 }
 
 interface ScrollIntent {
@@ -165,6 +166,7 @@ export const VirtualList: FC<VirtualListProps> = ({
   defaultScrollAlign = 'nearest',
   defaultScrollBehavior = 'auto',
   variant,
+  scrollbar = 'native',
   ...props
 }) => {
   const ariaActivedescendant = props['aria-activedescendant'];
@@ -320,6 +322,7 @@ export const VirtualList: FC<VirtualListProps> = ({
     <div
       data-lus-component="virtual-list"
       data-lus-variant={variant}
+      data-lus-scrollbar={scrollbar}
       className={viewport({className})}
       ref={ref}
       onScroll={handleScroll}
@@ -330,10 +333,18 @@ export const VirtualList: FC<VirtualListProps> = ({
     >
       <List
         {...props}
+        data-lus-part="list"
         className={list({type: listType, position})}
         ordered={isListOrdered}
         listRef={listRef}
-        style={listStyle}
+        style={{
+          ...listStyle,
+          margin: 0,
+          paddingBottom: 0,
+          paddingTop: 0,
+          border: 'none',
+          position: 'relative',
+        }}
       >
         {itemList}
       </List>

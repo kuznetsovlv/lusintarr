@@ -1,0 +1,191 @@
+@import './List/styles.css';
+@import './Item/styles.css';
+
+@property --lus-virtual-list-background {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-margin {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-padding {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-border {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-border-radius {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-shadow {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-outline {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-outline-offset {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-mask {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-scrollbar-width {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-scrollbar-color {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-scrollbar-gutter {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-scrollbar-size {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-scrollbar-track-background {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-scrollbar-track-border {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-scrollbar-track-border-radius {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-scrollbar-track-shadow {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-scrollbar-thumb-background {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-scrollbar-thumb-border {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-scrollbar-thumb-border-radius {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-scrollbar-thumb-shadow {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-scrollbar-thumb-background-hover {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-scrollbar-thumb-background-active {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-scrollbar-corner-background {
+  syntax: "*";
+  inherits: true;
+}
+
+[data-lus-component='virtual-list'] {
+  background: var(--lus-virtual-list-background, var(--lus-background));
+  margin: var(--lus-virtual-list-margin, var(--lus-margin));
+  padding: var(--lus-virtual-list-padding, var(--lus-padding));
+  border: var(--lus-virtual-list-border, var(--lus-border));
+  border-radius: var(--lus-virtual-list-border-radius, var(--lus-border-radius));
+  box-shadow: var(--lus-virtual-list-shadow, var(--lus-shadow));
+  outline: var(--lus-virtual-list-outline, var(--lus-outline));
+  outline-offset: var(--lus-virtual-list-outline-offset, var(--lus-outline-offset));
+  mask: var(--lus-virtual-list-mask, var(--lus-mask));
+
+  scrollbar-width: var(--lus-virtual-list-scrollbar-width, var(--lus-scrollbar-width));
+  scrollbar-color: var(--lus-virtual-list-scrollbar-color, var(--lus-scrollbar-color));
+  scrollbar-gutter: var(--lus-virtual-list-scrollbar-gutter, var(--lus-scrollbar-gutter));
+
+}
+
+@supports selector(::-webkit-scrollbar) {
+  [data-lus-component='virtual-list'][data-lus-scrollbar='custom'] {
+    scrollbar-width: auto;
+    scrollbar-color: auto;
+
+    &::-webkit-scrollbar {
+      width: var(--lus-virtual-list-scrollbar-size, var(--lus-scrollbar-size));
+      height: var(--lus-virtual-list-scrollbar-size, var(--lus-scrollbar-size));
+    }
+
+    &::-webkit-scrollbar-track {
+      background: var(--lus-virtual-list-scrollbar-track-background, var(--lus-scrollbar-track-background));
+      border: var(
+        --lus-virtual-list-scrollbar-track-border,
+        var(--lus-scrollbar-track-border)
+      );
+
+      border-radius: var(
+        --lus-virtual-list-scrollbar-track-border-radius,
+        var(--lus-scrollbar-track-border-radius)
+      );
+
+      box-shadow: var(
+        --lus-virtual-list-scrollbar-track-shadow,
+        var(--lus-scrollbar-track-shadow)
+      );
+    }
+
+    &::-webkit-scrollbar-thumb {
+      background: var(--lus-virtual-list-scrollbar-thumb-background, var(--lus-scrollbar-thumb-background));
+
+      border: var(--lus-virtual-list-scrollbar-thumb-border, var(--lus-scrollbar-thumb-border));
+
+      border-radius: var(--lus-virtual-list-scrollbar-thumb-border-radius, var(--lus-scrollbar-thumb-border-radius));
+
+      box-shadow: var(--lus-virtual-list-scrollbar-thumb-shadow, var(--lus-scrollbar-thumb-shadow));
+    }
+
+    &::-webkit-scrollbar-thumb:hover {
+      background: var(--lus-virtual-list-scrollbar-thumb-background-hover, var(--lus-scrollbar-thumb-background-hover));
+    }
+
+    &::-webkit-scrollbar-thumb:active {
+      background: var(--lus-virtual-list-scrollbar-thumb-background-active, var(--lus-scrollbar-thumb-background-active));
+    }
+
+    &::-webkit-scrollbar-corner {
+      background: var(--lus-virtual-list-scrollbar-corner-background, var(--lus-scrollbar-corner-background));
+    }
+  }
+}

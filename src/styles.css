@@ -1,6 +1,9 @@
 @layer theme, components, utilities;
 
 @import 'tailwindcss/theme.css' layer(theme) prefix(ltw);
+
+@import './components/VirtualList/styles.css' layer(components);
+
 @import 'tailwindcss/utilities.css' layer(utilities) prefix(ltw);
 
 :root {
@@ -29,8 +32,7 @@
 
   /* Scrollbar / standardized styling */
   --lus-scrollbar-width: auto;
-  --lus-scrollbar-color-thumb: var(--lus-color-foreground);
-  --lus-scrollbar-color-track: transparent;
+  --lus-scrollbar-color: auto;
   --lus-scrollbar-gutter: auto;
 
   /* Scrollbar / extended styling */
@@ -41,19 +43,14 @@
   --lus-scrollbar-track-border-radius: 0;
   --lus-scrollbar-track-shadow: none;
 
-  --lus-scrollbar-thumb-background: var(--lus-color-foreground);
-  --lus-scrollbar-thumb-border: 0 solid transparent;
-  --lus-scrollbar-thumb-border-radius: var(--lus-radius-md);
+  --lus-scrollbar-thumb-background: rgb(128 128 128 / 60%);
+  --lus-scrollbar-thumb-border: 2px solid transparent;
+  --lus-scrollbar-thumb-border-radius: 9999px;
   --lus-scrollbar-thumb-shadow: none;
 
-  --lus-scrollbar-thumb-background-hover:
-    var(--lus-scrollbar-thumb-background);
-
-  --lus-scrollbar-thumb-background-active:
-    var(--lus-scrollbar-thumb-background);
-
-  --lus-scrollbar-corner-background:
-    var(--lus-scrollbar-track-background);
+  --lus-scrollbar-thumb-background-hover: var(--lus-scrollbar-thumb-background);
+  --lus-scrollbar-thumb-background-active: var(--lus-scrollbar-thumb-background);
+  --lus-scrollbar-corner-background: var(--lus-scrollbar-track-background);
 
 }
 

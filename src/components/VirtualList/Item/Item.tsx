@@ -45,7 +45,7 @@ interface ItemProps extends LiHTMLAttributes<HTMLLIElement> {
 }
 
 export const item = tv({
-  base: 'ltw:bg-transparent ltw:w-fit ltw:h-fit ltw:p-0 ltw:m-0 ltw:border-0 ltw:absolute',
+  base: 'ltw:w-fit ltw:h-fit ltw:m-0! ltw:absolute!',
 });
 
 /**
@@ -104,8 +104,9 @@ const Item: FC<ItemProps> = ({
   return (
     <li
       {...props}
+      data-lus-part="item"
       className={item({className})}
-      style={{...style, top: `${shift}px`}}
+      style={{...style, margin: 0, top: `${shift}px`}}
       ref={ref}
     >
       {!!Marker && (

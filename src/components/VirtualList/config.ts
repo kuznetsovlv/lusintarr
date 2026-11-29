@@ -8,7 +8,7 @@ import {tv} from 'tailwind-variants';
  * should be rendered.
  */
 export const viewport = tv({
-  base: 'ltw:overflow-auto',
+  base: 'ltw:overflow-auto!',
 });
 
 /**
@@ -20,15 +20,14 @@ export const viewport = tv({
  */
 export const list = tv({
   base: [
-    'ltw:relative',
+    'ltw:relative!',
     'ltw:box-border',
     'ltw:min-w-full',
     'ltw:w-fit',
     'ltw:h-fit',
-    'ltw:m-0',
-    'ltw:py-0',
-    'ltw:border-0',
-    'ltw:bg-transparent',
+    'ltw:m-0!',
+    'ltw:py-0!',
+    'ltw:border-0!',
   ],
   variants: {
     type: {

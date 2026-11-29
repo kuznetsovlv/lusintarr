@@ -1,0 +1,56 @@
+@property --lus-virtual-list-item-background {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-item-padding {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-item-border {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-item-border-radius {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-item-shadow {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-item-outline {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-item-outline-offset {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-item-mask {
+  syntax: "*";
+  inherits: true;
+}
+
+:root {
+  --lus-virtual-list-item-background: transparent;
+  --lus-virtual-list-item-padding: 0;
+  --lus-virtual-list-item-border: none;
+}
+
+[data-lus-component='virtual-list'] > [data-lus-part='list'] > [data-lus-part='item'] {
+  background: var(--lus-virtual-list-item-background, transparent);
+  padding: var(--lus-virtual-list-item-padding, 0);
+  border: var(--lus-virtual-list-item-border, none);
+  border-radius: var(--lus-virtual-list-item-border-radius, var(--lus-border-radius));
+  box-shadow: var(--lus-virtual-list-item-shadow, var(--lus-shadow));
+  outline: var(--lus-virtual-list-item-outline, var(--lus-outline));
+  outline-offset: var(--lus-virtual-list-item-outline-offset, var(--lus-outline-offset));
+  mask: var(--lus-virtual-list-item-mask, var(--lus-mask));
+}

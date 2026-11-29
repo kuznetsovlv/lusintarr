@@ -1,0 +1,34 @@
+@property --lus-virtual-list-content-background {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-content-shadow {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-content-outline {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-content-outline-offset {
+  syntax: "*";
+  inherits: true;
+}
+
+@property --lus-virtual-list-content-mask {
+  syntax: "*";
+  inherits: true;
+}
+
+
+[data-lus-component='virtual-list'] > [data-lus-part='list'] {
+  background: var(--lus-virtual-list-content-background, transparent);
+  box-shadow: var(--lus-virtual-list-content-shadow, var(--lus-shadow));
+  outline: var(--lus-virtual-list-content-outline, var(--lus-outline));
+  outline-offset: var(--lus-virtual-list-content-outline-offset,var(--lus-outline-offset));
+  mask: var(--lus-virtual-list-content-mask, var(--lus-mask));
+
+}

@@ -8,8 +8,10 @@
   "private": false,
   "packageManager": "pnpm@11.1.2",
   "files": [
-    "dist"
+    "dist",
+    "web-types.json"
   ],
+  "web-types": "./web-types.json",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
