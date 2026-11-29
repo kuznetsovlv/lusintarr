@@ -10,17 +10,24 @@ import {Header, Button} from '@/story_components';
 import type {Layout} from '@/types';
 
 export interface DemoPlanetsProps
-  extends Omit<VirtualListProps, 'items' | 'className'>, DemoProps {
+  extends Omit<VirtualListProps, 'items' | 'className' | 'title'>, DemoProps {
   items: Planet[];
   itemLayout: Layout;
 }
 
 interface ItemProps
-  extends Omit<VirtualListProps, 'items' | 'className'>, Planet {
+  extends Omit<VirtualListProps, 'items' | 'className' | 'id'>, Planet {
   layout: Layout;
 }
 
-const Item: FC<ItemProps> = ({layout, radius, name, satellites, ...props}) => {
+const Item: FC<ItemProps> = ({
+  layout,
+  radius,
+  name,
+  satellites,
+  id,
+  ...props
+}) => {
   const [isOpen, {toggle}] = useToggle(false);
   const buttonHeight = Math.floor(80 * Math.sqrt(radius));
 
@@ -54,6 +61,7 @@ const Item: FC<ItemProps> = ({layout, radius, name, satellites, ...props}) => {
             {!!satellites.length && (
               <VirtualList
                 items={satellites}
+                id={String(id)}
                 {...props}
                 className="ltw:font-sans ltw:text-sm ltw:leading-6"
               />
