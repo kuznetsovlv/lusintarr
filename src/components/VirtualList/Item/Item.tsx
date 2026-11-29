@@ -86,7 +86,7 @@ const Item: FC<ItemProps> = ({
     }
   });
 
-  const [observe, unobserve] = useResizeObserver(resizeHandler);
+  const [observe, unobserve] = useResizeObserver(resizeHandler, 'border-box');
 
   useOnLayoutMount(() => {
     observe(ref);
