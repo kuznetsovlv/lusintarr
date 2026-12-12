@@ -47,6 +47,7 @@ Current areas of development include:
 
 - virtualization;
 - data-heavy UI;
+- 
 - content-oriented components;
 - accessibility;
 - performance.
